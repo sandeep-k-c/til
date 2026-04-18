@@ -6,10 +6,12 @@ Short notes on things I pick up day to day. One file per learning.
 
 ### Categories
 
+- [AI](ai/)
 - [CLI](cli/)
-- [SQL](sql/)
+- [Data Governance](data-governance/)
 - [Git](git/)
 - [Product](product/)
+- [SQL](sql/)
 
 ---
 
